@@ -49,3 +49,53 @@ The results show association, not proven cause. Product mix may also explain dif
 ## Files
 - `Superstore_Analysis_Final.ipynb`: the full analysis
 - `requirements.txt`: Python libraries used
+- ## SQL Analysis (MySQL 8.0)
+
+In addition to Python-based exploratory data analysis,
+this project uses MySQL to analyze 9,994 retail order records.
+
+### SQL Skills Demonstrated
+- Database and table creation
+- Data import and validation
+- GROUP BY and aggregate functions
+- HAVING and CASE statements
+- Window functions: RANK() and LAG()
+- Common Table Expressions (CTEs)
+
+### Key SQL Findings
+
+1. **Overall Performance**
+   - Total Sales: $2,297,200.86
+   - Total Profit: $286,397.02
+
+2. **Regional Performance**
+   - West has the highest profit margin: 14.94%.
+   - Central has the lowest profit margin: 7.92%.
+
+3. **Loss-Making Subcategories**
+   - Tables: $17,725 loss
+   - Bookcases: $3,473 loss
+
+4. **Discount Analysis**
+   - Discounts above 20% resulted in a total loss
+     of approximately $135,376.
+
+5. **Customer Analysis**
+   - Sean Miller generated the highest sales.
+
+6. **Yearly Sales Growth**
+   - 2015: -2.83%
+   - 2016: 29.47%
+   - 2017: 20.36%
+
+### SQL Files
+
+- [SQL Queries](superstore_queries.sql)
+
+### SQL Output Screenshots
+
+![Sales and Regional Analysis](sql_sales_region_loss.png.png)
+
+![Discount and Customer Analysis](sql_discounts_customers.png.png)
+
+![Yearly Sales Growth](sql_yearly_growth.png.png)
