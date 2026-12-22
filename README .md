@@ -34,14 +34,17 @@ Two-page dashboard built on the same data (`Superstore_Dashboard.pbix`).
 
 **Page 1: Overview.** KPI cards, monthly sales trend, profit by region, profit margin by category, and slicers for region, segment and year.
 
-![Dashboard page 1](dashboard_page1.png)
+![Dashboard page 1](dashboard_page1.png.png)
 
 **Page 2: Where is the store losing money?** Profit by discount band and by sub-category, with losses in red.
 
-![Dashboard page 2](dashboard_page2.png)
+![Dashboard page 2](dashboard_page2.png.png)
 
 ## SQL (MySQL)
 `superstore_queries.sql` recreates the main results in MySQL 8: regional performance (GROUP BY), loss-making sub-categories (HAVING), profit by discount band (CASE), top customers (RANK) and yearly growth (CTE and LAG). The results match the Python analysis.
+![SQL results: discounts and customers](sql_discounts_customers.png.png)
+![SQL results: sales by region and loss](sql_sales_region_loss.png.png)
+![SQL results: yearly growth](sql_yearly_growth.png.png)
 
 ## What the notebook covers
 - Data loading, quality checks (missing values, duplicates) and date handling
